@@ -6,6 +6,8 @@
 // @author       柠檬味氨水, Cai
 // @match        https://jwcjwxt2.fzu.edu.cn:82/login.htm
 // @grant        GM_xmlhttpRequest
+// @updateURL    https://github.com/ACaiCat/mastering-primary-math/raw/refs/heads/main/script.user.js
+// @downloadURL  https://github.com/ACaiCat/mastering-primary-math/raw/refs/heads/main/script.user.js
 // ==/UserScript==
 
 (function () {
