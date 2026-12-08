@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         我的小学数学非常好
 // @namespace    https://www.fzu.edu.cn/
-// @version      0.3
+// @version      1.0
 // @description  自动识别fzu教务处的验证码(本地)并填充
 // @author       柠檬味氨水, Cai
 // @match        https://jwcjwxt2.fzu.edu.cn:82/login.htm
